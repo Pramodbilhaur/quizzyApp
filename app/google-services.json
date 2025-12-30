@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413983648412",
+    "project_id": "quizzyapp-f1281",
+    "storage_bucket": "quizzyapp-f1281.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413983648412:android:0564d12f728d4b46e69b59",
+        "android_client_info": {
+          "package_name": "com.example.quizzyapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN1ZiTRGgmPj2olbOE_hEHyfRy02eTiRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
